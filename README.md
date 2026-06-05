@@ -1,5 +1,3 @@
-# Grey-Cat-2026-writeups
-# Grey-Cat-2026-writeups
-# Grey-Cat-2026-writeups
-# Grey-Cat-2026-writeups
-# Grey-Cat-2026-writeups
+This is a WIP for personal reference
+
+Feel free to use them as you wish
